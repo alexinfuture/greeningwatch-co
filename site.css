@@ -117,11 +117,10 @@ figcaption { font-size: 0.82rem; color: var(--ink-2); margin-top: 0.7rem; }
 /* Home hero */
 .hero { position: relative; overflow: hidden; padding: clamp(2.4rem, 5vw, 4.6rem) 0 clamp(3.4rem, 7vw, 6rem); }
 .hero .wrap { position: relative; z-index: 1; }
-/* Hero background: the top-left quarter of a dial, with a seconds hand that ticks. */
+/* Hero background: part of a large dial whose hands show the visitor's own clock time. Desktop shows the top-left quarter, phones and portrait tablets show the full height. */
 .dialbox { --d: clamp(1100px, 112vw, 1800px); position: absolute; right: 0; bottom: 0; width: calc(var(--d) * 0.58); height: calc(var(--d) * 0.5); overflow: hidden; pointer-events: none; opacity: 0.08; color: var(--ink); }
 .dialbox svg { position: absolute; left: 0; top: 0; width: var(--d); height: var(--d); display: block; }
-.dialbox .sec { transform-box: view-box; transform-origin: 50% 50%; transform: rotate(312deg); animation: tick 60s steps(60) infinite; }
-@keyframes tick { from { transform: rotate(282deg); } to { transform: rotate(642deg); } }
+.dialbox .hand { transform-box: view-box; transform-origin: 50% 50%; }
 .hero .copy { grid-column: 1 / span 7; padding-top: clamp(0.5rem, 3vw, 3rem); }
 .hero .pic { grid-column: 8 / span 5; }
 .hero .pic .plate { aspect-ratio: 4 / 5; }
@@ -303,7 +302,7 @@ figcaption { font-size: 0.82rem; color: var(--ink-2); margin-top: 0.7rem; }
 @media (max-width: 900px) {
   h1 { line-height: 1.08; }
   h2 { line-height: 1.12; }
-  .dialbox { --d: 820px; bottom: auto; top: 0; }
+  .dialbox { --d: 620px; bottom: auto; top: 0; height: var(--d); }
   .phead h1 { max-width: none; }
   .menu { display: block; }
   .nav { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--paper); border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 0; padding: 0.4rem var(--pad) 1.2rem; }

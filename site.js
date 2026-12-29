@@ -102,6 +102,7 @@
       if (h1) h1.focus({ preventScroll: true });
     }
     watch();
+    fitDial();
   }
   window.addEventListener("hashchange", function () { show(false); });
   document.addEventListener("click", function (e) {
@@ -166,11 +167,43 @@
       else if (h === 6 || h === 9) s += '<rect x="492" y="84" width="16" height="52"' + rot + '/>';
       else s += '<circle cx="500" cy="108" r="17"' + rot + '/>';
     }
-    s += '<polygon points="500,235 514,470 500,530 486,470" transform="rotate(304 500 500)"/>';
-    s += '<polygon points="500,110 511,470 500,530 489,470" transform="rotate(54 500 500)"/>';
-    s += '<g class="sec"><rect x="499" y="62" width="2.5" height="520"/><circle cx="500" cy="500" r="9"/></g></g>';
+    s += '<polygon class="hand hr" points="500,235 514,470 500,530 486,470"/>';
+    s += '<polygon class="hand mn" points="500,110 511,470 500,530 489,470"/>';
+    s += '<g class="hand sec"><rect x="499" y="62" width="2.5" height="520"/><circle cx="500" cy="500" r="9"/></g></g>';
     svg.innerHTML = s;
   });
+
+  /* The dial shows the visitor's own clock time. It reads the device clock only: nothing is requested, stored or sent. */
+  var dialbox = $(".dialbox"), hr = $(".dialbox .hr"), mn = $(".dialbox .mn"), sc = $(".dialbox .sec"), clockTimer = null;
+  var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function setHands() {
+    var n = new Date(), s = n.getSeconds(), m = n.getMinutes() + s / 60, h = (n.getHours() % 12) + m / 60;
+    hr.style.transform = "rotate(" + (h * 30).toFixed(2) + "deg)";
+    mn.style.transform = "rotate(" + (m * 6).toFixed(2) + "deg)";
+    sc.style.transform = "rotate(" + (s * 6) + "deg)";
+  }
+  function runClock() {
+    clearTimeout(clockTimer);
+    if (!hr || document.hidden) return;
+    setHands();
+    var now = Date.now();
+    clockTimer = setTimeout(runClock, (still ? 60000 - now % 60000 : 1000 - now % 1000) + 20);
+  }
+  document.addEventListener("visibilitychange", runClock);
+  runClock();
+
+  /* On phones and portrait tablets the dial fills the space from the top of the hero down to the photo. */
+  var narrow = window.matchMedia ? window.matchMedia("(max-width: 900px)") : null;
+  function fitDial() {
+    if (!dialbox || !narrow) return;
+    if (!narrow.matches) { dialbox.style.removeProperty("--d"); return; }
+    var wrap = $(".hero .wrap"), pic = $(".hero .pic");
+    var h = wrap.offsetTop + pic.offsetTop;
+    if (h > 200) dialbox.style.setProperty("--d", Math.round(h) + "px");
+  }
+  window.addEventListener("resize", fitDial);
+  window.addEventListener("load", fitDial);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitDial);
 
   /* ---------- Drawer ---------- */
   var drawer = $("#drawer"), scrim = $("#scrim"), lastFocus = null, current = null;

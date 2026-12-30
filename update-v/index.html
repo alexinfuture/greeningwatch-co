@@ -20,6 +20,13 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#home" aria-label="Greening Watch Co. home"><svg class="oak" viewBox="0 0 740 790" aria-hidden="true"><use href="#oak" width="740" height="790"/></svg><span class="bt"><b>GREENING</b><span>Watch Company</span></span></a>
+    <div class="cur" data-cur>
+      <button type="button" class="cur-btn" aria-haspopup="listbox" aria-expanded="false" aria-controls="cur-menu" aria-label="Currency, US dollars. Change currency"><span class="cur-dial" aria-hidden="true"></span><span class="cur-code">USD</span><span class="cur-chev" aria-hidden="true"></span></button>
+      <ul class="cur-menu" id="cur-menu" role="listbox" aria-label="Show prices in" hidden>
+        <li role="option" tabindex="-1" data-cur-opt="USD" aria-selected="true"><b>USD</b><span>US dollars</span></li>
+        <li role="option" tabindex="-1" data-cur-opt="CAD" aria-selected="false"><b>CAD</b><span>Canadian dollars</span></li>
+      </ul>
+    </div>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
       <a href="#watches">The Watches</a>
@@ -206,7 +213,7 @@
     <div class="wrap" data-r>
       <p class="label">The watches</p>
       <h1 tabindex="-1">13 Watches <span class="mk">Built by Hand</span>, One at a Time</h1>
-      <p class="lede">Every model is built to order. Choose one to see the dial up close, its full specification and what it costs. Prices are in Canadian dollars before tax.</p>
+      <p class="lede">Every model is built to order. Choose one to see the dial up close, its full specification and what it costs. Prices are shown in <span data-cur-name>US dollars</span> before tax. Use the currency menu at the top of the page to switch between US and Canadian dollars.</p>
     </div>
   </section>
   <div class="wrap" id="cols"></div>
@@ -504,6 +511,7 @@
             <input id="wl-for" name="for" type="text" placeholder="Our 10th anniversary">
           </div>
         </div>
+        <input type="hidden" name="currency" id="wl-cur" value="USD">
         <button class="btn" type="submit">Add Me to the Wait List</button>
       </form>
       <div class="done" id="wl-done" hidden tabindex="-1">
@@ -530,7 +538,7 @@
         <details open><summary>Are Greening Watches Really Built by Hand?</summary><p>Yes. Each watch is assembled by hand in Ottawa by one person, from fixing the dial to the movement through to the final test. The dial is a Greening design. The movement, case, crystal, hands and strap are sourced from specialist suppliers.</p></details>
         <details><summary>Do I Need to Have Children to Own One?</summary><p>No. A Greening is a well-built watch before it's anything else. Buy one to mark a first home, an anniversary or a promotion, or because you like the dial. Handing it down is there if you ever want it.</p></details>
         <details><summary>Why Can't I Buy One Today?</summary><p>There's no stock. A watch is only built once someone has asked for it, and one person can only build so many. Join the wait list and we'll email you when your build can start.</p></details>
-        <details><summary>How Much Does a Greening Cost?</summary><p>Prices run from C$649 to C$1,754.82 before tax, and each watch's price is on its page. There's no need to spend tens of thousands on a watch worth handing down.</p></details>
+        <details><summary>How Much Does a Greening Cost?</summary><p>Prices run from <span data-price-min>$650 USD</span> to <span data-price-max>$1,750 USD</span> before tax, and each watch's price is on its page. You can switch between US and Canadian dollars at the top of any page. There's no need to spend tens of thousands on a watch worth handing down.</p></details>
         <details><summary>What Movement Is Inside?</summary><p>Ten models use an automatic movement from Seiko or Miyota that winds itself as you wear it. Apex, Overdrive and Velocity use a Seiko quartz chronograph movement. The beat rate, running time and jewel count for each one are on the Built by Hand page.</p></details>
         <details><summary>How Long Does It Run and How Accurate Is It?</summary><p>The automatics run for 40 hours or more off the wrist from a full wind. Seiko rates the NH35 and NH34 at -20 to +40 seconds a day, and Miyota rates the 9122 at -10 to +30. Those are the makers' outer limits. Your watch's own timing results come with it.</p></details>
         <details><summary>Is It Water Resistant?</summary><p>Every cased watch is pressure tested. No model has a published depth rating yet, and one will be listed with each watch once its test results support it. Until then, keep it out of the water.</p></details>
@@ -559,7 +567,7 @@
     <a href="#built-by-hand">Built by Hand</a>
     <a href="#questions">Questions</a>
     <a href="#wait-list">Join the Wait List</a>
-    <p>Greening Watch Company. Prices are in Canadian dollars before tax.</p>
+    <p>Greening Watch Company. Prices are shown in <span data-cur-name>US dollars</span> before tax.</p>
   </div>
 </footer>
 

@@ -19,43 +19,43 @@
   var MOVE_ORDER = ["nh35", "nh34", "vk63", "m9122", "ne20"];
 
   var WATCHES = [
-    { id: "first-light", col: "reverence", name: "First Light", kk: "One Year in the Oak", price: "C$649",
+    { id: "first-light", col: "reverence", name: "First Light", kk: "One Year in the Oak", usd: 650, cad: 950,
       desc: "Among the fine grey growth rings on the ivory dial, one gold line picks out a single year. The ring is the same on every First Light, and the year it stands for is yours to choose. A long blue minute hand reaches past it.",
       mov: "nh35", cs: "39 mm steel", thick: "12.2 mm", lugs: "20 mm", l2l: "", crystal: "Sapphire", lume: "Blue lume on the markers", bezel: "", band: ["Bracelet", "Steel"], back: "Glass" },
-    { id: "firmament", col: "reverence", name: "Firmament", kk: "Three Stars on the Horizon", price: "C$749.40",
+    { id: "firmament", col: "reverence", name: "Firmament", kk: "Three Stars on the Horizon", usd: 750, cad: 1100,
       desc: "After a few minutes in the dark, more stars come into view. Firmament is drawn from that slow change. Gold points stand out among faint specks on midnight blue, and three stars sit on a shallow gold arc below the hands.",
       mov: "nh35", cs: "39 mm two-tone", thick: "12.2 mm", lugs: "20 mm", l2l: "", crystal: "Sapphire", lume: "Blue lume on the markers", bezel: "", band: ["Bracelet", "Two-tone"], back: "Glass" },
-    { id: "hearth", col: "reverence", name: "Hearth", kk: "A Doorway in Burgundy", price: "C$699.40",
+    { id: "hearth", col: "reverence", name: "Hearth", kk: "A Doorway in Burgundy", usd: 700, cad: 1000,
       desc: "Two fine arches curve above the oak and trace the shape of a doorway. It suits a first home or a first anniversary. The warm gold outline stands out against burgundy.",
       mov: "nh35", cs: "39 mm two-tone", thick: "12.2 mm", lugs: "20 mm", l2l: "", crystal: "Sapphire", lume: "Blue lume on the markers", bezel: "", band: ["Bracelet", "Two-tone"], back: "Glass" },
-    { id: "equinox", col: "reverence", name: "Equinox", kk: "The Line Between Day and Night", price: "C$1,199.84",
+    { id: "equinox", col: "reverence", name: "Equinox", kk: "The Line Between Day and Night", usd: 1200, cad: 1750,
       desc: "The calendar gives equal space to the weekday and the month, with the date below. A fine gold line runs between the two counters and separates two shades of ivory, the way light and dark trade places through the year.",
       mov: "m9122", cs: "Gold-tone, size being confirmed", thick: "", lugs: "", l2l: "", crystal: "Sapphire", lume: "", bezel: "", band: ["Strap", "Brown leather"], back: "Glass" },
-    { id: "homeward-gmt", col: "pursuit", name: "Homeward GMT", kk: "The Path Home", price: "C$939.67",
+    { id: "homeward-gmt", col: "pursuit", name: "Homeward GMT", kk: "The Path Home", usd: 950, cad: 1350,
       desc: "Two gold edges trace a winding road across the black dial, from five towards eleven. It's there as a reminder to always make your way back home. The red hand reads the hour against the 24-hour bezel.",
       mov: "nh34", cs: "40 mm steel", thick: "13.5 mm", lugs: "20 mm", l2l: "", crystal: "Sapphire", lume: "Green lume on the markers, C3 on the hands", bezel: "24-hour scale, 120 clicks", band: ["Strap", "Black rubber"], back: "Solid steel" },
-    { id: "bastion", col: "pursuit", name: "Bastion", kk: "Ridgeline", price: "C$699.12",
+    { id: "bastion", col: "pursuit", name: "Bastion", kk: "Ridgeline", usd: 700, cad: 1000,
       desc: "Two ridges meet above six o'clock. A sliver of gold catches the light along the far crest, like the last sun on a mountainside. Broad silver hands cross an open field of pine green.",
       mov: "nh35", cs: "40 mm two-tone", thick: "13.2 mm", lugs: "20 mm", l2l: "46.5 mm", crystal: "Sapphire", lume: "Green lume on the markers, C3 on the hands", bezel: "Elapsed-time scale", band: ["Bracelet", "Two-tone"], back: "Solid steel" },
-    { id: "vanguard", col: "pursuit", name: "Vanguard", kk: "A Contour Across the Dial", price: "C$649.43",
+    { id: "vanguard", col: "pursuit", name: "Vanguard", kk: "A Contour Across the Dial", usd: 650, cad: 950,
       desc: "A fine silver line runs from the eight o'clock marker across a printed map and bends around the centre of the black dial. Pale luminous dots and an orange seconds hand keep the time easy to read.",
       mov: "nh35", cs: "39 mm steel", thick: "12.2 mm", lugs: "20 mm", l2l: "", crystal: "Sapphire", lume: "Green lume on the markers, C3 on the hands", bezel: "", band: ["Bracelet", "Steel"], back: "Solid steel" },
-    { id: "apex", col: "pursuit", name: "Apex", kk: "Three Rings for Three Counters", price: "C$843",
+    { id: "apex", col: "pursuit", name: "Apex", kk: "Three Rings for Three Counters", usd: 850, cad: 1200,
       desc: "Navy, oxblood and green give each counter its own colour, and three narrow gold rings tie them together. A dark stopwatch hand crosses the ivory dial, ready for the next lap.",
       mov: "vk63", cs: "40 mm steel", thick: "15.5 mm", lugs: "20 mm", l2l: "", crystal: "Coated mineral", lume: "Lume batons", bezel: "", band: ["Bracelet", "Steel"], back: "Solid steel" },
-    { id: "overdrive", col: "pursuit", name: "Overdrive", kk: "Silver Under the Scales", price: "C$823.20",
+    { id: "overdrive", col: "pursuit", name: "Overdrive", kk: "Silver Under the Scales", usd: 825, cad: 1200,
       desc: "Three silver counters break up the black dial, each with its own fine scale. Orange timing marks stand out above the pale hands.",
       mov: "vk63", cs: "39.3 mm steel", thick: "13 mm", lugs: "20 mm", l2l: "", crystal: "Sapphire", lume: "Lume batons", bezel: "", band: ["Strap", "Black rubber"], back: "Solid steel" },
-    { id: "velocity", col: "pursuit", name: "Velocity", kk: "Three Lines in the Ice", price: "C$833.16",
+    { id: "velocity", col: "pursuit", name: "Velocity", kk: "Three Lines in the Ice", usd: 850, cad: 1200,
       desc: "Three short streaks of silver run across the ice-blue dial and pick up the thin edges of the dark counters. Red ticks near one o'clock add a flash of colour above the silver hands.",
       mov: "vk63", cs: "39.3 mm steel", thick: "13 mm", lugs: "20 mm", l2l: "", crystal: "Sapphire", lume: "Lume batons", bezel: "", band: ["Bracelet", "Steel"], back: "Solid steel" },
-    { id: "origin", col: "dynasty", name: "Origin", kk: "Where the Roots Begin", price: "C$698",
+    { id: "origin", col: "dynasty", name: "Origin", kk: "Where the Roots Begin", usd: 700, cad: 1000,
       desc: "On a green dial, a single line runs down from the hands and divides into the roots of an oak. Fine gold branches reach towards the hour marks. Follow them back and they meet at one point, just below the hands.",
       mov: "nh35", cs: "39 mm steel", thick: "12.2 mm", lugs: "20 mm", l2l: "", crystal: "Sapphire", lume: "Blue lume on the markers", bezel: "", band: ["Strap", "Dark brown leather"], back: "Glass" },
-    { id: "north-star", col: "dynasty", name: "North Star", kk: "A Bearing to Keep", price: "C$698",
+    { id: "north-star", col: "dynasty", name: "North Star", kk: "A Bearing to Keep", usd: 700, cad: 1000,
       desc: "Eight points in warm gold form a compass star above six o'clock. Blue hands pass over it, a small reminder of someone whose advice still comes to mind at a crossroads.",
       mov: "nh35", cs: "39 mm steel", thick: "12.2 mm", lugs: "20 mm", l2l: "", crystal: "Sapphire", lume: "Blue lume on the markers", bezel: "", band: ["Strap", "Cognac leather"], back: "Glass" },
-    { id: "continuum", col: "dynasty", name: "Continuum", kk: "The Hours Still to Come", price: "C$1,754.82",
+    { id: "continuum", col: "dynasty", name: "Continuum", kk: "The Hours Still to Come", usd: 1750, cad: 2500,
       desc: "The arc on the left shows how much running time is left before the watch needs winding. Two circles count the weekday and the date. A gold line outlines all three against deep blue oak rings.",
       mov: "ne20", cs: "Gold-tone, size being confirmed", thick: "", lugs: "", l2l: "", crystal: "Sapphire", lume: "", bezel: "", band: ["Strap", "Brown leather"], back: "Glass" }
   ];
@@ -64,6 +64,11 @@
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var byId = {};
   WATCHES.forEach(function (w) { byId[w.id] = w; });
+  /* ---------- Currency: US dollars by default, Canadian dollars on request ---------- */
+  var CURS = { USD: "US dollars", CAD: "Canadian dollars" }, cur = "USD";
+  try { var saved = window.localStorage.getItem("greening-currency"); if (saved && CURS[saved]) cur = saved; } catch (e) {}
+  function amount(n) { return "$" + n.toLocaleString("en-US") + " " + cur; }
+  function money(w) { return amount(cur === "CAD" ? w.cad : w.usd); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
   /* ---------- Watch tiles ---------- */
@@ -72,11 +77,11 @@
     var list = WATCHES.filter(function (w) { return w.col === c.id; });
     var tiles = list.map(function (w, i) {
       var big = i === 0;
-      return '<button type="button" class="tile' + (big ? " big" : "") + '" data-open="' + w.id + '" data-r aria-label="See ' + esc(w.name) + ', ' + w.price + '">' +
+      return '<button type="button" class="tile' + (big ? " big" : "") + '" data-open="' + w.id + '" data-r aria-label="See ' + esc(w.name) + ', ' + money(w) + '">' +
         '<span class="plate" style="display:block"><img loading="lazy" src="/assets/' + w.id + '.jpg" width="760" height="855" alt="Greening ' + esc(w.name) + '"></span>' +
         '<span class="nm">' + esc(w.name) + '</span><span class="kk">' + esc(w.kk) + '</span>' +
         (big ? '<span class="ds">' + esc(w.desc) + '</span>' : "") +
-        '<span class="pr"><span>' + w.price + '</span><i>Wait List Open</i></span></button>';
+        '<span class="pr"><span data-price="' + w.id + '">' + money(w) + '</span><i>Wait List Open</i></span></button>';
     }).join("");
     return '<section class="col" id="col-' + c.id + '"><div class="col-head" data-r><h2>' + c.name + '</h2><p>' + c.line + " " + list.length + ' watches.</p></div>' +
       '<div class="tiles">' + tiles + '<div class="note ' + c.span + '" data-r><b>' + c.note[0] + '</b>' + c.note[1] + '</div></div></section>';
@@ -124,7 +129,7 @@
   var sel = $("#wl-model");
   WATCHES.forEach(function (w) {
     var o = document.createElement("option");
-    o.value = w.id; o.textContent = w.name + " (" + w.price + ")";
+    o.value = w.id; o.textContent = w.name + " (" + money(w) + ")";
     sel.appendChild(o);
   });
 
@@ -267,7 +272,7 @@
     $("#dr-kk").textContent = w.kk;
     $("#dr-desc").textContent = w.desc;
     $("#dr-spec").innerHTML = specRows(w).map(function (s) { return "<div><dt>" + s[0] + "</dt><dd>" + esc(s[1]) + "</dd></div>"; }).join("");
-    $("#dr-price").innerHTML = w.price + "<small>before tax</small>";
+    $("#dr-price").innerHTML = money(w) + "<small>before tax</small>";
     $("#dr-cta").textContent = "Join the Wait List for " + w.name;
     drawer.scrollTop = 0;
     drawer.classList.add("on"); scrim.classList.add("on");
@@ -349,6 +354,56 @@
     $("#wl-done-p").textContent = "Thanks, " + name.value.trim() + ". We'll email " + email.value.trim() + " when your build can start.";
     form.hidden = true; done.hidden = false; done.focus();
   });
+
+  /* ---------- Currency selector ---------- */
+  var curBox = $("[data-cur]"), curBtn = $(".cur-btn"), curMenu = $(".cur-menu"), curOpts = $$("[data-cur-opt]");
+  function paintCurrency() {
+    document.documentElement.setAttribute("data-currency", cur);
+    $$("[data-price]").forEach(function (el) { var w = byId[el.getAttribute("data-price")]; if (w) el.textContent = money(w); });
+    $$(".tile").forEach(function (t) { var w = byId[t.getAttribute("data-open")]; if (w) t.setAttribute("aria-label", "See " + w.name + ", " + money(w)); });
+    $$("option", sel).forEach(function (o) { var w = byId[o.value]; if (w) o.textContent = w.name + " (" + money(w) + ")"; });
+    if (current) $("#dr-price").innerHTML = money(current) + "<small>before tax</small>";
+    var key = cur === "CAD" ? "cad" : "usd", all = WATCHES.map(function (w) { return w[key]; });
+    $$("[data-price-min]").forEach(function (el) { el.textContent = amount(Math.min.apply(null, all)); });
+    $$("[data-price-max]").forEach(function (el) { el.textContent = amount(Math.max.apply(null, all)); });
+    $$("[data-cur-name]").forEach(function (el) { el.textContent = CURS[cur]; });
+    var hid = $("#wl-cur"); if (hid) hid.value = cur;
+    if (curBtn) {
+      $(".cur-code", curBtn).textContent = cur;
+      curBtn.setAttribute("aria-label", "Currency, " + CURS[cur] + ". Change currency");
+      curOpts.forEach(function (o) { o.setAttribute("aria-selected", o.getAttribute("data-cur-opt") === cur ? "true" : "false"); });
+    }
+  }
+  function setCurrency(c) {
+    if (!CURS[c] || c === cur) return;
+    cur = c;
+    try { window.localStorage.setItem("greening-currency", cur); } catch (e) {}
+    paintCurrency();
+    /* Hook for the checkout forms: listen for this event to swap the USD and CAD form. */
+    try { document.dispatchEvent(new CustomEvent("greening:currency", { detail: { currency: cur } })); } catch (e) {}
+  }
+  function openCur(open, focusOpt) {
+    if (!curMenu) return;
+    curMenu.hidden = !open;
+    curBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    if (open && focusOpt) (curOpts.filter(function (o) { return o.getAttribute("aria-selected") === "true"; })[0] || curOpts[0]).focus();
+  }
+  if (curBox) {
+    curBtn.addEventListener("click", function () { openCur(curMenu.hidden, true); });
+    curBtn.addEventListener("keydown", function (e) { if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); openCur(true, true); } });
+    curOpts.forEach(function (o, i) {
+      o.addEventListener("click", function () { setCurrency(o.getAttribute("data-cur-opt")); openCur(false); curBtn.focus(); });
+      o.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); curOpts[(i + (e.key === "ArrowDown" ? 1 : curOpts.length - 1)) % curOpts.length].focus(); }
+        else if (e.key === "Enter" || e.key === " ") { e.preventDefault(); o.click(); }
+        else if (e.key === "Escape") { openCur(false); curBtn.focus(); }
+        else if (e.key === "Tab") { openCur(false); }
+      });
+    });
+    document.addEventListener("click", function (e) { if (!curBox.contains(e.target)) openCur(false); });
+    window.addEventListener("hashchange", function () { openCur(false); });
+  }
+  paintCurrency();
 
   show(true);
 })();

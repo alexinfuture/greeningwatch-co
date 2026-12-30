@@ -19,3 +19,7 @@ Deployed on Render as a static site from the `main` branch, with the repository 
 - The wait list form checks its fields and shows a confirmation, but it is not connected to anything yet, so nothing is sent or saved.
 - Warranty, returns and water resistance are not on the site yet.
 - The photos are 980 px wide. Swap in the full-size originals from OpenArt before launch.
+
+## Revision preview
+
+`/update-v/` holds a revision of the site for review. It is not linked from the main site and carries `noindex, nofollow`. It shares the images in `/assets/`.

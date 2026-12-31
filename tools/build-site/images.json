@@ -1,0 +1,217 @@
+{
+ "apex.jpg": {
+  "h": 1600,
+  "small": true,
+  "w": 1422
+ },
+ "bastion.jpg": {
+  "h": 940,
+  "small": false,
+  "w": 836
+ },
+ "continuum.jpg": {
+  "h": 1600,
+  "small": true,
+  "w": 1600
+ },
+ "equinox.jpg": {
+  "h": 1600,
+  "small": true,
+  "w": 1422
+ },
+ "firmament.jpg": {
+  "h": 1600,
+  "small": true,
+  "w": 1422
+ },
+ "first-light.jpg": {
+  "h": 1600,
+  "small": true,
+  "w": 1422
+ },
+ "hearth.jpg": {
+  "h": 1600,
+  "small": true,
+  "w": 1422
+ },
+ "homeward-gmt.jpg": {
+  "h": 1600,
+  "small": true,
+  "w": 1422
+ },
+ "life-azimuth-close.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-azimuth-wide.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-barber-pole-close.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-barber-pole-wide.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-heart-of-oak-close.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-heart-of-oak-wide.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-high-flight-close.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-high-flight-wide.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-keepsake-close.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-keepsake-wide.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-passaggio-close.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-passaggio-wide.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-root-note-close.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-root-note-wide.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-scramble-close.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-scramble-wide.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-sostenuto-close.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-sostenuto-wide.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-stag-close.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-stag-wide.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-stillwater-close.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-stillwater-wide.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-thirteen-klicks-close.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-thirteen-klicks-wide.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-twelfth-fret-close.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-twelfth-fret-wide.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-underway-close.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-underway-wide.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-wild-blue-close.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "life-wild-blue-wide.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "north-star.jpg": {
+  "h": 1600,
+  "small": true,
+  "w": 1422
+ },
+ "origin.jpg": {
+  "h": 1600,
+  "small": true,
+  "w": 1422
+ },
+ "overdrive.jpg": {
+  "h": 1600,
+  "small": true,
+  "w": 1422
+ },
+ "vanguard.jpg": {
+  "h": 1600,
+  "small": true,
+  "w": 1422
+ },
+ "velocity.jpg": {
+  "h": 1600,
+  "small": true,
+  "w": 1422
+ }
+}

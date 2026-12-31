@@ -44,10 +44,14 @@ def must(h, old, new, count=1):
     assert h.count(old) >= 1, "missing: " + old[:70]
     return h.replace(old, new) if count == 0 else h.replace(old, new, count)
 
+IMAGES = json.load(open(os.path.join(HERE, "images.json")))  # true sizes, and which photos have an 800 px copy
+
 def img(src, w, h, alt, lazy=True, sizes="(max-width: 560px) 92vw, 46vw"):
-    extra = ""
-    if src.startswith("life-"):  # lifestyle photos come in two widths, 800 and 1600
-        extra = ' srcset="%s/%s 800w, %s/%s 1600w" sizes="%s"' % (A, src[:-4] + "-800.jpg", A, src, sizes)
+    extra, m = "", IMAGES.get(src)
+    if m:
+        w, h = m["w"], m["h"]
+        if m["small"]:
+            extra = ' srcset="%s/%s 800w, %s/%s %dw" sizes="%s"' % (A, src[:-4] + "-800.jpg", A, src, w, sizes)
     return '<img %ssrc="%s/%s"%s width="%d" height="%d" alt="%s">' % ('loading="lazy" ' if lazy else "", A, src, extra, w, h, e(alt))
 
 def render(w, lazy=True):

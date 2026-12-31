@@ -113,7 +113,7 @@ NEW = [
         ("A Cream Ring at the Edge", "For the binding round the body."),
         ("Leather, No Bracelet", "So nothing scratches the back of the neck."),
         ("The Name", "The twelfth fret is the octave. It's the same note, one generation up.")],
-  shots=[("close", "A hand on the neck of a sunburst acoustic.", "A guitarist's left hand wraps round the neck of a sunburst acoustic guitar, with a Greening Twelfth Fret on his wrist"),
+  shots=[("close", "A hand on the neck of a sunburst acoustic.", "A seated guitarist in a denim shirt frets a chord on a sunburst acoustic guitar held in his lap, with a Greening Twelfth Fret on his left wrist"),
          ("wide", "Playing on the porch steps for his daughter.", "A man plays a sunburst acoustic guitar on porch steps while his young daughter listens")]),
  dict(id="root-note", range="musicians", group=None, role="Bassist", name="Root Note", kk="Four Strings, Four Beats",
   spec="41 mm cushion case with a wide polished bezel, charcoal dial, thick black leather strap, no date",

@@ -3,7 +3,7 @@
 Run from anywhere:  python3 tools/build-site/build.py
 Content lives in partials/*.html, originals.json and new_watches.py. Styles are site.css and the script is site.template.js, both in this folder."""
 import json, os, re, html, shutil
-from new_watches import NEW, ORIGINAL_SHOTS
+from new_watches import NEW, ORIGINAL_SHOTS, GIFT
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
@@ -51,7 +51,7 @@ def render(w, lazy=True):
     dims = (760, 855) if w["range"] == "originals" else (818, 1024)
     return img(w["id"] + ".jpg", dims[0], dims[1], "Greening " + w["name"], lazy)
 
-def tile(w, big=False, role=False):
+def tile(w, big=False, role=False, gift=False):
     soon = w["range"] != "originals"
     pr = ('<span class="pr soon"><span>Coming Soon</span></span>' if soon else
           '<span class="pr"><span data-price="%s">%s</span><i>Wait List Open</i></span>' % (w["id"], usd(w)))
@@ -61,7 +61,7 @@ def tile(w, big=False, role=False):
             '<span class="nm">%s</span><span class="kk">%s</span>%s%s</a>') % (
         " big" if big else "", wurl(w["id"]), attrs, label, render(w),
         '<span class="role">%s</span>' % e(w["role"]) if role else "", e(w["name"]), e(w["kk"]),
-        '<span class="ds">%s</span>' % e(w["desc"]) if big else "", pr)
+        '<span class="ds">%s</span>' % e(GIFT[w["id"]] if gift else w["desc"]) if (big or gift) else "", pr)
 
 def spec_rows(w):
     m, q, r = MOVES[w["mov"]], w["mov"] == "vk63", []
@@ -260,6 +260,7 @@ def build_veterans():
     b = ['<section class="phead"><div class="wrap" data-r><p class="label">Veterans</p>'
          '<h1>For Those Who Served, <span class="mk">and Those Still Serving</span></h1>'
          '<p class="lede">Nine watches, three for each country. Each one carries a detail that only someone from that branch will read.</p>'
+         '<p class="lede">Buying for someone who served? The note under each watch explains what they\'ll see in it, so you can choose with confidence.</p>'
          '<p class="soon">Coming Soon</p><p class="jumps">%s</p>'
          '<div class="filter" role="group" aria-label="Show one branch"><button type="button" data-branch-btn="all" aria-pressed="true">All Branches</button>'
          '<button type="button" data-branch-btn="army" aria-pressed="false">Army</button><button type="button" data-branch-btn="navy" aria-pressed="false">Navy</button>'
@@ -267,7 +268,7 @@ def build_veterans():
          % "".join('<a href="#%s">%s</a>' % (i, n) for i, n, _ in COUNTRIES)]
     for i, n, look in COUNTRIES:
         b.append('<section class="col" id="%s"><div class="wrap"><div class="col-head" data-r><h2>%s</h2><p>%s</p></div><div class="tiles t3">%s</div></div></section>'
-                 % (i, n, e(look), "".join(tile(w, role=True) for w in vets if w["group"] == i)))
+                 % (i, n, e(look), "".join(tile(w, role=True, gift=True) for w in vets if w["group"] == i)))
     b.append('<section class="sec" style="background:var(--paper-2)"><div class="wrap"><div class="days-head" data-r><div style="grid-column:1 / span 7">'
              '<p class="label">After the uniform</p><h2>Worn on the Days <span class="mk">That Come After</span></h2></div>'
              '<p>A dock, a hillside, a snowy trail. The watch goes where you go now.</p></div>%s</div></section>' % gallery([

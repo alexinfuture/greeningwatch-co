@@ -147,3 +147,16 @@ ORIGINAL_SHOTS = {
                   ("scene-interview.jpg", 980, 1225, "His first real interview.", "A young man in a suit shakes hands with an interviewer, a Greening Homeward GMT on his left wrist")],
  "bastion": [("bastion-granite.jpg", 1345, 896, "Bastion on wet granite.", "A Greening Bastion with a green dial and gold-toned bezel resting on wet granite with misty hills behind")],
 }
+
+# Veterans page only: a plain-words note under each watch for someone buying it as a gift.
+GIFT = {
+ "azimuth": "The bezel paces a 12-mile march in three hours, the foot march that comes at the end of the Expert Infantryman Badge test. The numbers round the dial come from the compass soldiers learn to navigate with. A soldier will recognise both without being told.",
+ "underway": "At sea the day is split into shifts called watches, most of them four hours long. This dial marks each change at 12, 4 and 8. The red and green dots are the lights every ship carries on its left and right sides, and haze grey is the colour of the ships themselves.",
+ "wild-blue": "The dial fades from sky blue to near black, the way the sky darkens as an aircraft climbs. The orange hand keeps Zulu time, the single clock aircrew work to wherever they are. The small 29.92 is the standard altimeter setting, a number pilots know by heart.",
+ "stag": "Stag is the Army's word for sentry duty, and a turn often lasts two hours. The red on the bezel marks those two hours, so the wearer can time one. The numerals glow the colour of a brew, which is what soldiers call a mug of tea. The grey strap and the small circled L echo the watches the Army issues.",
+ "heart-of-oak": "Heart of Oak is the Navy's march, and the Greening oak on the dial picks that up. The four coloured dots are the colours of Uckers, the board game sailors play below decks. The amber seconds hand is for the daily tot of rum the Navy once served.",
+ "scramble": "The dial is the blue-grey of the uniform and the strap is the brown of a flying jacket. The two small counters are laid out the way they are on the chronographs issued to aircrew. The 1013 is the standard pressure setting, a number pilots know by heart.",
+ "thirteen-klicks": "For years, Canadian soldiers had to march 13 kilometres with a loaded pack against the clock. The bezel paces that march and the red 13 marks the finish. The white dial is for winter whites, and white with red gives you Canada's colours without a maple leaf.",
+ "barber-pole": "In the Second World War, one group of Canadian escort ships painted red and white stripes on its funnels and became known as the Barber Pole Brigade. The Atlantic fleet still wears the mark. The striped seconds hand carries it, and the pale dial takes its colour from the sea greys of those years.",
+ "high-flight": "Yellow is the colour of Canada's training and rescue aircraft, so it's on the seconds hand, the 12 and the first quarter of the bezel. The watch is named for High Flight, the poem a young pilot in the Canadian air force wrote in 1941. The numbers round the dial are compass headings as they're given in the far north.",
+}

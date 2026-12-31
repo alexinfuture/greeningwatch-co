@@ -1,0 +1,50 @@
+  <section class="phead">
+    <div class="wrap" data-r>
+      <p class="label">The wait list</p>
+      <h1 tabindex="-1">Put Your Name Down for <span class="mk">a Watch Built Just for You</span></h1>
+      <p class="lede">Each Greening is built after someone asks for it. Tell us which one you'd like and we'll email you when your build can start.</p>
+    </div>
+  </section>
+  <section style="padding-bottom:clamp(3.5rem,8vw,7rem)">
+    <div class="wrap grid wl">
+      <div class="copy" data-r>
+        <h2 style="font-size:clamp(1.8rem,2.8vw,2.4rem)">What Happens After You Join</h2>
+        <ol class="after">
+          <li><b>You pick a model</b>Or tell us you're still deciding.</li>
+          <li><b>We email you when your build can start</b>Builds are started in the order people joined.</li>
+          <li><b>You confirm before anything is built</b>Joining the list costs nothing.</li>
+          <li><b>Your watch is built, tested and filmed</b>Then it's boxed with its certificate and sent to you.</li>
+        </ol>
+      </div>
+      <form id="wl-form" novalidate data-r>
+        <div class="fields">
+          <div class="field">
+            <label for="wl-name">Your name</label>
+            <input id="wl-name" name="name" type="text" autocomplete="name" required>
+            <span class="err" id="wl-name-err" role="alert"></span>
+          </div>
+          <div class="field">
+            <label for="wl-email">Email</label>
+            <input id="wl-email" name="email" type="email" autocomplete="email" required>
+            <span class="err" id="wl-email-err" role="alert"></span>
+          </div>
+          <div class="field full">
+            <label for="wl-model">Which watch would you like?</label>
+            <select id="wl-model" name="model"><option value="">I'm still deciding</option></select>
+          </div>
+          <div class="field full">
+            <label for="wl-for">Who or what is it for? (optional)</label>
+            <input id="wl-for" name="for" type="text" placeholder="Our 10th anniversary">
+          </div>
+        </div>
+        <input type="hidden" name="currency" id="wl-cur" value="USD">
+        <button class="btn" type="submit">Add Me to the Wait List</button>
+      </form>
+      <div class="done" id="wl-done" hidden tabindex="-1">
+        <h3 id="wl-done-h">You're on the Wait List</h3>
+        <p id="wl-done-p"></p>
+        <p class="preview">Preview only. This form isn't connected yet, so nothing was sent or saved.</p>
+        <div class="cta-row"><a class="btn ghost" href="#watches">Back to the Watches</a></div>
+      </div>
+    </div>
+  </section>

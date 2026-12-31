@@ -4,6 +4,16 @@
   "small": true,
   "w": 1422
  },
+ "azimuth.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "barber-pole.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
  "bastion.jpg": {
   "h": 940,
   "small": false,
@@ -29,15 +39,30 @@
   "small": true,
   "w": 1422
  },
+ "heart-of-oak.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
  "hearth.jpg": {
   "h": 1600,
   "small": true,
   "w": 1422
  },
+ "high-flight.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
  "homeward-gmt.jpg": {
   "h": 1600,
   "small": true,
   "w": 1422
+ },
+ "keepsake.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
  },
  "life-azimuth-close.jpg": {
   "h": 2000,
@@ -204,6 +229,51 @@
   "small": true,
   "w": 1422
  },
+ "passaggio.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "root-note.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "scramble.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "sostenuto.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "stag.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "stillwater.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "thirteen-klicks.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "twelfth-fret.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
+ "underway.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
+ },
  "vanguard.jpg": {
   "h": 1600,
   "small": true,
@@ -213,5 +283,10 @@
   "h": 1600,
   "small": true,
   "w": 1422
+ },
+ "wild-blue.jpg": {
+  "h": 2000,
+  "small": true,
+  "w": 1600
  }
 }

@@ -44,8 +44,11 @@ def must(h, old, new, count=1):
     assert h.count(old) >= 1, "missing: " + old[:70]
     return h.replace(old, new) if count == 0 else h.replace(old, new, count)
 
-def img(src, w, h, alt, lazy=True):
-    return '<img %ssrc="%s/%s" width="%d" height="%d" alt="%s">' % ('loading="lazy" ' if lazy else "", A, src, w, h, e(alt))
+def img(src, w, h, alt, lazy=True, sizes="(max-width: 560px) 92vw, 46vw"):
+    extra = ""
+    if src.startswith("life-"):  # lifestyle photos come in two widths, 800 and 1600
+        extra = ' srcset="%s/%s 800w, %s/%s 1600w" sizes="%s"' % (A, src[:-4] + "-800.jpg", A, src, sizes)
+    return '<img %ssrc="%s/%s"%s width="%d" height="%d" alt="%s">' % ('loading="lazy" ' if lazy else "", A, src, extra, w, h, e(alt))
 
 def render(w, lazy=True):
     dims = (760, 855) if w["range"] == "originals" else (818, 1024)
@@ -89,12 +92,12 @@ def gallery(items):
     out = ['<div class="days">']
     for tag, f, w, h, alt, title, text, href, lt in items:
         out.append('<article class="day" data-r><span class="age">%s</span><div class="plate">%s</div><h3>%s</h3><p>%s</p>'
-                   '<p class="worn"><a class="tl" href="%s">%s</a></p></article>' % (e(tag), img(f, w, h, alt), e(title), e(text), href, e(lt)))
+                   '<p class="worn"><a class="tl" href="%s">%s</a></p></article>' % (e(tag), img(f, w, h, alt, sizes="(max-width: 700px) 92vw, 25vw"), e(title), e(text), href, e(lt)))
     return "".join(out) + "</div>"
 
 def shot_item(wid, kind, tag):
     w = ALL[wid]; s = [x for x in w["shots"] if x[0] == kind][0]
-    return (tag, "life-%s-%s.jpg" % (wid, kind), 692, 865, s[2], w["name"], s[1], wurl(wid), "See " + w["name"])
+    return (tag, "life-%s-%s.jpg" % (wid, kind), 1600, 2000, s[2], w["name"], s[1], wurl(wid), "See " + w["name"])
 
 # ---------------------------------------------------------------- shell
 OAK = '<symbol id="oak" viewBox="255 114 740 790"><path d="M358 754 C294 686 255 596 255 491 C255 283 420 114 625 114 C830 114 995 283 995 491 C995 596 956 686 892 754 L854 720 C911 660 943 579 943 491 C943 310 802 164 625 164 C448 164 307 310 307 491 C307 579 339 660 396 720 Z"/><path d="M625 203 C681 203 719 242 736 292 C803 271 871 337 853 405 C941 438 933 580 842 603 C796 616 740 577 683 612 C666 505 765 459 800 369 C741 425 659 454 659 555 C659 685 732 738 866 792 L798 859 L665 743 L684 898 Q625 909 566 898 L585 743 L452 859 L384 792 C518 738 591 685 591 555 C591 454 509 425 450 369 C485 459 584 505 567 612 C510 577 454 616 408 603 C317 580 309 438 397 405 C379 337 447 271 514 292 C531 242 569 203 625 203 Z"/></symbol>'
@@ -194,15 +197,15 @@ def build_home():
     h = must(h, "<dd>models run on an automatic movement", "<dd>Originals run on an automatic movement")
     h = must(h, "on every automatic, from a full wind.", "on every automatic in The Originals, from a full wind.")
     doors = [("originals", "scene-hug.jpg", 980, 1225, "A father kneels in a front hallway and hugs his son, with a Greening First Light on the hand resting on the boy's back", "Wait List Open", "13 watches to wear now and hand down later."),
-             ("veterans", "life-thirteen-klicks-close.jpg", 692, 865, ALL["thirteen-klicks"]["shots"][0][2], "Coming Soon", "9 watches for those who served, by country and branch."),
-             ("womens", "life-keepsake-wide.jpg", 692, 865, ALL["keepsake"]["shots"][1][2], "Coming Soon", "2 watches at 31 mm, each with one fine copper line."),
-             ("musicians", "life-twelfth-fret-close.jpg", 692, 865, ALL["twelfth-fret"]["shots"][0][2], "Coming Soon", "4 watches for the pianist, guitarist, bassist and singer.")]
+             ("veterans", "life-thirteen-klicks-close.jpg", 1600, 2000, ALL["thirteen-klicks"]["shots"][0][2], "Coming Soon", "9 watches for those who served, by country and branch."),
+             ("womens", "life-keepsake-wide.jpg", 1600, 2000, ALL["keepsake"]["shots"][1][2], "Coming Soon", "2 watches at 31 mm, each with one fine copper line."),
+             ("musicians", "life-twelfth-fret-close.jpg", 1600, 2000, ALL["twelfth-fret"]["shots"][0][2], "Coming Soon", "4 watches for the pianist, guitarist, bassist and singer.")]
     sec = ['<section class="sec" style="border-top:1px solid var(--line)"><div class="wrap"><div class="days-head" data-r>'
            '<div style="grid-column:1 / span 7"><p class="label">The watches</p><h2>Four Ranges, <span class="mk">Each Drawn for the Person Wearing It</span></h2></div>'
            '<p>Every Greening dial carries one idea that the right person reads straight away.</p></div><div class="doors">']
     for k, f, w, hh, alt, tag, line in doors:
         sec.append('<a class="door" href="%s" data-r><div class="plate">%s</div><span class="tag">%s</span><h3>%s</h3><p>%s</p><span class="tl">See %s</span></a>'
-                   % (U[k], img(f, w, hh, alt), tag, e(RANGES[k]), e(line), e(RANGES[k])))
+                   % (U[k], img(f, w, hh, alt, sizes="(max-width: 560px) 92vw, (max-width: 900px) 46vw, 24vw"), tag, e(RANGES[k]), e(line), e(RANGES[k])))
     sec.append("</div></div></section>\n\n  ")
     i = h.index("</section>") + len("</section>")
     h = h[:i] + "\n\n  " + "".join(sec) + h[i:].lstrip()
@@ -317,7 +320,7 @@ def build_watch(w, sibs):
     if soon:
         label = " · ".join([RANGES[rk]] + ([CNAME[w["group"]]] if w.get("group") else []) + [w["role"]])
         buy = '<p class="price soon">Coming Soon</p>' + dl([("Design", w["spec"])])
-        shots = [("life-%s-%s.jpg" % (w["id"], k), 692, 865, cap, alt) for k, cap, alt in w["shots"]]
+        shots = [("life-%s-%s.jpg" % (w["id"], k), 1600, 2000, cap, alt) for k, cap, alt in w["shots"]]
         nods_h = {"veterans": "What Only You Will Read on This Dial", "womens": "What's Drawn on the Dial", "musicians": "What a Player Will Spot"}[rk]
         nods = ('<section class="sec" style="background:var(--paper-2)"><div class="wrap"><div data-r><p class="label">On the dial</p><h2>%s</h2></div>'
                 '<div class="nodgrid">%s</div></div></section>') % (nods_h, "".join('<div data-r><h3>%s</h3><p>%s</p></div>' % (e(t), e(x)) for t, x in w["nods"]))
